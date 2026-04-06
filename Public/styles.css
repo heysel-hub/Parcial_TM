@@ -30,7 +30,8 @@ nav a{
   background:black;
   border-radius:50%;
 }
-.hero{
+.mensajito{
+  background:#8c8c8c;
   display:flex;
   justify-content:space-between;
   padding:40px;
